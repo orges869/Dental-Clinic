@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Libertinus+Math&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Manchester Dental Care</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <ul>
+          <div class="logo-section">
+            <img id="logo" src="logo.png" alt="logo" />
+            <p>Manchester Dental Care</p>
+          </div>
+          <div class="nav-links">
+            <li class="active">
+              <a href="#about-banner" class="active">About Us</a>
+            </li>
+            <li><a href="#services-section">Services</a></li>
+            <li><a href="#location-section">Location & Contact</a></li>
+          </div>
+          <div class="header-contact">
+            <a href="tel:+441612345678" class="phone-header">0161 234 5678</a>
+            <a href="#contact" class="appointment-btn">Book Appointment</a>
+          </div>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero">
+        <div id="content">
+          <h1>Trusted Dental Care in the Heart of Manchester</h1>
+          <p>Professional dental services for all ages</p>
+          <button id="contact-btn">Contact Us</button>
+          <div id="phone-number">0161 234 5678</div>
+        </div>
+        <img src="image.jpg" id="image" />
+      </section>
+    </main>
+
+    <div class="dental-cards">
+      <!-- Schedule Card -->
+      <div class="dental-card" style="--r: -15" data-title="Opening Hours">
+        <div class="card-icon">
+          <svg viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M128 0c17.7 0 32 14.3 32 32V64H288V32c0-17.7 14.3-32 32-32s32 14.3 32 32V64h48c26.5 0 48 21.5 48 48v48H0V112C0 85.5 21.5 64 48 64H96V32c0-17.7 14.3-32 32-32zM0 192H448V464c0 26.5-21.5 48-48 48H48c-26.5 0-48-21.5-48-48V192zm64 80v32c0 8.8 7.2 16 16 16h32c8.8 0 16-7.2 16-16V272c0-8.8-7.2-16-16-16H80c-8.8 0-16 7.2-16 16zm128 0v32c0 8.8 7.2 16 16 16h32c8.8 0 16-7.2 16-16V272c0-8.8-7.2-16-16-16H208c-8.8 0-16 7.2-16 16zm144-16c-8.8 0-16 7.2-16 16v32c0 8.8 7.2 16 16 16h32c8.8 0 16-7.2 16-16V272c0-8.8-7.2-16-16-16H336zM64 400v32c0 8.8 7.2 16 16 16h32c8.8 0 16-7.2 16-16V400c0-8.8-7.2-16-16-16H80c-8.8 0-16 7.2-16 16zm144-16c-8.8 0-16 7.2-16 16v32c0 8.8 7.2 16 16 16h32c8.8 0 16-7.2 16-16V400c0-8.8-7.2-16-16-16H208zm112 16v32c0 8.8 7.2 16 16 16h32c8.8 0 16-7.2 16-16V400c0-8.8-7.2-16-16-16H336c-8.8 0-16 7.2-16 16z"
+            />
+          </svg>
+        </div>
+        <div class="card-content">
+          <h3>Opening Hours</h3>
+          <div class="schedule-list">
+            <div class="schedule-item">
+              <span>Monday - Friday</span>
+              <span>08:30 - 17:30</span>
+            </div>
+            <div class="schedule-item">
+              <span>Saturday</span>
+              <span>09:00 - 14:00</span>
+            </div>
+            <div class="schedule-item">
+              <span>Sunday</span>
+              <span>Closed</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Card -->
+      <div class="dental-card" style="--r: 5" data-title="Contact">
+        <div class="card-icon">
+          <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M164.9 24.6c-7.7-18.6-28-28.5-47.4-23.2l-88 24C12.1 30.2 0 46 0 64C0 311.4 200.6 512 448 512c18 0 33.8-12.1 38.6-29.5l24-88c5.3-19.4-4.6-39.7-23.2-47.4l-96-40c-16.3-6.8-35.2-2.1-46.3 11.6L304.7 368C234.3 334.7 177.3 277.7 144 207.3l49.4-40.4c13.7-11.2 18.4-30 11.6-46.3l-40-96z"
+            />
+          </svg>
+        </div>
+        <div class="card-content">
+          <h3>Contact</h3>
+          <div class="contact-list">
+            <div class="contact-item">
+              <span class="label">Phone:</span>
+              <a href="tel:+441612345678">0161 234 5678</a>
+            </div>
+            <div class="contact-item">
+              <span class="label">Email:</span>
+              <a href="mailto:info@manchesterdentalcare.co.uk"
+                >info@manchesterdentalcare.co.uk</a
+              >
+            </div>
+            <div class="contact-item">
+              <span class="label">Emergency:</span>
+              <a href="tel:+441611111111">0161 111 1111</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Location Card -->
+      <div class="dental-card" style="--r: 25" data-title="Location">
+        <div class="card-icon">
+          <svg viewBox="0 0 384 512" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M215.7 499.2C267 435 384 279.4 384 192C384 86 298 0 192 0S0 86 0 192c0 87.4 117 243 168.3 307.2c12.3 15.3 35.1 15.3 47.4 0zM192 128a64 64 0 1 1 0 128 64 64 0 1 1 0-128z"
+            />
+          </svg>
+        </div>
+        <div class="card-content">
+          <h3>Location</h3>
+          <div class="location-list">
+            <div class="location-item">
+              <span class="label">Address:</span>
+              <span>125 King Street, Manchester</span>
+            </div>
+            <div class="location-item">
+              <span class="label">Floor:</span>
+              <span>2nd Floor, Suite 205</span>
+            </div>
+            <div class="location-item">
+              <span class="label">Parking:</span>
+              <span>Free for patients</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- About Us Banner -->
+    <section id="about-banner">
+      <div class="banner-content">
+        <div class="content-box">
+          <h2>About Us</h2>
+          <p>
+            Our dental practice offers specialised services with modern
+            technology and professional staff. With over 15 years of experience,
+            we are committed to providing the finest dental care for all our
+            patients.
+          </p>
+          <p>
+            Our mission is to ensure the health of your smile with personalised
+            treatment and high quality care at every visit.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team-section">
+      <div class="team-container">
+        <h2>Our Professional Team</h2>
+
+        <!-- Dr. James Richardson -->
+        <div class="doctor-bio">
+          <div class="doctor-image">
+            <div class="image-placeholder"></div>
+          </div>
+          <div class="doctor-content">
+            <h3>Dr. James Richardson</h3>
+            <h4>Why we chose dentistry?</h4>
+            <p>
+              Dr. Richardson has a deep passion for helping patients achieve
+              optimal oral health. With over 18 years of experience, he believes
+              that every smile deserves the finest professional care and the
+              most advanced treatment available.
+            </p>
+
+            <div class="bio-sections">
+              <div class="education">
+                <h5>Education</h5>
+                <ul>
+                  <li>BDS - University of Manchester</li>
+                  <li>MSc in Implantology - King's College London</li>
+                  <li>
+                    Fellowship in Oral Surgery - Royal College of Surgeons
+                  </li>
+                </ul>
+              </div>
+
+              <div class="interests">
+                <h5>Personal Interests</h5>
+                <ul>
+                  <li>Photography and travel</li>
+                  <li>Modern dental technology</li>
+                  <li>Cycling and hiking</li>
+                </ul>
+              </div>
+            </div>
+
+            <button class="learn-more-btn">Learn More</button>
+          </div>
+        </div>
+
+        <!-- Dr. Sarah Thompson -->
+        <div class="doctor-bio">
+          <div class="doctor-image">
+            <div class="image-placeholder"></div>
+          </div>
+          <div class="doctor-content">
+            <h3>Dr. Sarah Thompson</h3>
+            <h4>Specialising in orthodontics</h4>
+            <p>
+              Dr. Thompson specialises in orthodontics and has a unique approach
+              to teeth straightening. She believes that a beautiful smile
+              positively impacts confidence and quality of life for patients.
+            </p>
+
+            <div class="bio-sections">
+              <div class="education">
+                <h5>Education</h5>
+                <ul>
+                  <li>BDS - University of Leeds</li>
+                  <li>MSc in Orthodontics - University of Birmingham</li>
+                  <li>Invisalign Certification - Align Technology</li>
+                </ul>
+              </div>
+
+              <div class="interests">
+                <h5>Personal Interests</h5>
+                <ul>
+                  <li>Reading and writing</li>
+                  <li>Yoga and meditation</li>
+                  <li>Traditional cooking</li>
+                </ul>
+              </div>
+            </div>
+
+            <button class="learn-more-btn">Learn More</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services-section">
+      <div class="services-container">
+        <h2>OUR SERVICES</h2>
+        <div class="services-grid">
+          <!-- General Services -->
+          <div class="service-card">
+            <div class="service-header">
+              <div class="service-number">01</div>
+              <h3>GENERAL DENTISTRY</h3>
+            </div>
+            <div class="service-content">
+              <p>
+                Professional dental care for the whole family with advanced
+                technology and the highest quality standards.
+              </p>
+              <ul class="service-list">
+                <li>Regular check-ups and diagnostics</li>
+                <li>Professional teeth cleaning</li>
+                <li>Aesthetic composite fillings</li>
+                <li>Cavity treatment and restorations</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Orthodontics -->
+          <div class="service-card">
+            <div class="service-header">
+              <div class="service-number">02</div>
+              <h3>ORTHODONTICS</h3>
+            </div>
+            <div class="service-content">
+              <p>
+                Correction of tooth and jaw positioning with modern appliances
+                for perfect results.
+              </p>
+              <ul class="service-list">
+                <li>Traditional metal braces</li>
+                <li>Aesthetic ceramic braces</li>
+                <li>Invisible orthodontics (Invisalign)</li>
+                <li>Retainers and maintenance</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Oral Surgery -->
+          <div class="service-card">
+            <div class="service-header">
+              <div class="service-number">03</div>
+              <h3>ORAL SURGERY</h3>
+            </div>
+            <div class="service-content">
+              <p>
+                Specialised surgical procedures with minimally invasive
+                techniques and advanced technology.
+              </p>
+              <ul class="service-list">
+                <li>Complex tooth extractions</li>
+                <li>Wisdom tooth surgery</li>
+                <li>Preparation for dental implants</li>
+                <li>Treatment of oral infections</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Dental Implants -->
+          <div class="service-card">
+            <div class="service-header">
+              <div class="service-number">04</div>
+              <h3>DENTAL IMPLANTS</h3>
+            </div>
+            <div class="service-content">
+              <p>
+                Replacement of missing teeth with high-quality titanium implants
+                for long-lasting results.
+              </p>
+              <ul class="service-list">
+                <li>Single and multiple implants</li>
+                <li>Fixed bridges on implants</li>
+                <li>Full fixed dentures</li>
+                <li>Bone grafting and sinus lift</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Cosmetic Dentistry -->
+          <div class="service-card">
+            <div class="service-header">
+              <div class="service-number">05</div>
+              <h3>COSMETIC DENTISTRY</h3>
+            </div>
+            <div class="service-content">
+              <p>
+                Aesthetic smile transformation with advanced technology for
+                natural and beautiful results.
+              </p>
+              <ul class="service-list">
+                <li>Professional teeth whitening</li>
+                <li>Porcelain and composite veneers</li>
+                <li>Aesthetic bonding and contouring</li>
+                <li>Complete smile makeover</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Pediatric Dentistry -->
+          <div class="service-card">
+            <div class="service-header">
+              <div class="service-number">06</div>
+              <h3>PEDIATRIC DENTISTRY</h3>
+            </div>
+            <div class="service-content">
+              <p>
+                Specialised dental care for children in a safe, professional and
+                friendly environment.
+              </p>
+              <ul class="service-list">
+                <li>Check-ups and prevention for children</li>
+                <li>Pain-free and stress-free treatment</li>
+                <li>Fluoride treatment and sealants</li>
+                <li>Education for children and parents</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location-section">
+      <div class="location-container">
+        <h2>FIND US HERE</h2>
+
+        <div class="location-content">
+          <div class="location-info">
+            <div class="address-card">
+              <h3>Manchester City Centre</h3>
+              <p>2nd Floor, Suite 205</p>
+              <p>125 King Street, Manchester M2 4NH</p>
+              <div class="contact-buttons">
+                <button class="maps-btn">🗺️ Open in Google Maps</button>
+              </div>
+            </div>
+
+            <!-- MOVED CONTACT PART INSIDE LOCATION-INFO -->
+            <div class="contact-part">
+              <h3>Contact</h3>
+              <div id="contact-list">
+                <div class="contact-items">
+                  <span class="label">Phone</span>
+                  <a href="tel:+441612345678">0161 234 5678</a>
+                </div>
+                <div class="contact-items">
+                  <span class="label">Email</span>
+                  <a href="mailto:info@manchesterdentalcare.co.uk"
+                    >info@manchesterdentalcare.co.uk</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="map-container">
+            <div class="google-map">
+              <!-- Google Maps will be embedded here -->
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2374.1234567890123!2d-2.2426!3d53.4808!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNTPCsDI4JzUxLjAiTiAywrAxNCczMy40Ilc%3D!5e0!3m2!1sen!2suk!4v1234567890"
+                width="100%"
+                height="100%"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              >
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+      <div class="pattern-overlay"></div>
+      <div class="faq-container">
+        <h2>Frequently Asked Questions</h2>
+
+        <div class="faq-grid">
+          <div class="faq-item">
+            <button class="faq-question">
+              <h3>What dental services do we offer?</h3>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                We offer a comprehensive range of dental services including:
+                teeth cleaning, fillings, crowns, dental implants, orthodontics,
+                oral surgery and much more. Our specialist team is trained to
+                provide the finest dental care.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <h3>How often should I visit the dentist?</h3>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                We recommend regular check-ups every 6 months for professional
+                cleaning and general examination. This helps prevent major
+                problems and keeps your oral health in optimal condition.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <h3>Do you accept NHS patients?</h3>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Yes, we accept NHS patients and most private dental insurance
+                plans. Please contact our practice before your visit to confirm
+                if your insurance is accepted and to understand your coverage.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <h3>How can I book an appointment?</h3>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                You can book an appointment by calling us on 0161 234 5678,
+                emailing info@manchesterdentalcare.co.uk, or visiting our
+                practice at 125 King Street, 2nd Floor, Manchester.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <h3>Do you provide emergency services?</h3>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Yes, we provide emergency dental services. If you have a dental
+                emergency outside of regular hours, please call us and we will
+                do our best to help you as quickly as possible.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <h3>What should I bring to my first visit?</h3>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                For your first visit, please bring: your ID, NHS card or private
+                insurance details (if you have them), a list of medications you
+                are currently taking, and any recent dental X-rays you may have.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="card">
+      <ul>
+        <li class="iso-pro">
+          <span></span>
+          <span></span>
+          <span></span>
+          <a href="">
+            <svg
+              viewBox="0 0 320 512"
+              xmlns="http://www.w3.org/2000/svg"
+              class="svg"
+            >
+              <path
+                d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"
+              ></path>
+            </svg>
+          </a>
+        </li>
+        <li class="iso-pro">
+          <span></span>
+          <span></span>
+          <span></span>
+          <a href="">
+            <svg
+              class="svg"
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 512 512"
+            >
+              <path
+                d="M459.37 151.716c.325 4.548.325 9.097.325 13.645 0 138.72-105.583 298.558-298.558 298.558-59.452 0-114.68-17.219-161.137-47.106 8.447.974 16.568 1.299 25.34 1.299 49.055 0 94.213-16.568 130.274-44.832-46.132-.975-84.792-31.188-98.112-72.772 6.498.974 12.995 1.624 19.818 1.624 9.421 0 18.843-1.3 27.614-3.573-48.081-9.747-84.143-51.98-84.143-102.985v-1.299c13.969 7.797 30.214 12.67 47.431 13.319-28.264-18.843-46.781-51.005-46.781-87.391 0-19.492 5.197-37.36 14.294-52.954 51.655 63.675 129.3 105.258 216.365 109.807-1.624-7.797-2.599-15.918-2.599-24.04 0-57.828 46.782-104.934 104.934-104.934 30.213 0 57.502 12.67 76.67 33.137 23.715-4.548 46.456-13.32 66.599-25.34-7.798 24.366-24.366 44.833-46.132 57.827 21.117-2.273 41.584-8.122 60.426-16.243-14.292 20.791-32.161 39.308-52.628 54.253z"
+              ></path>
+            </svg>
+          </a>
+        </li>
+        <li class="iso-pro">
+          <span></span>
+          <span></span>
+          <span></span>
+          <a href="">
+            <svg
+              class="svg"
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 448 512"
+            >
+              <path
+                d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"
+              ></path>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-grid">
+          <!-- Navigation Links -->
+          <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul class="footer-links">
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#location">Location</a></li>
+              <li><a href="#contact">Contact</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#appointments">Appointments</a></li>
+              <li><a href="#team">Our Team</a></li>
+            </ul>
+          </div>
+
+          <!-- Services Section -->
+          <div class="footer-section">
+            <h3>Our Services</h3>
+            <div class="services-grid-footer">
+              <div class="service-item">
+                <span>General Dentistry</span>
+              </div>
+              <div class="service-item">
+                <span>Cosmetic Dentistry</span>
+              </div>
+              <div class="service-item">
+                <span>Orthodontics</span>
+              </div>
+              <div class="service-item">
+                <span>Oral Surgery</span>
+              </div>
+              <div class="service-item">
+                <span>Pediatric Dentistry</span>
+              </div>
+              <div class="service-item">
+                <span>Periodontics</span>
+              </div>
+              <div class="service-item">
+                <span>Endodontics</span>
+              </div>
+              <div class="service-item">
+                <span>Dental Implants</span>
+              </div>
+              <div class="service-item">
+                <span>Teeth Whitening</span>
+              </div>
+              <div class="service-item">
+                <span>Emergency Dental</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Social Links -->
+          <div class="footer-section">
+            <h3>Follow Us</h3>
+            <div class="social-links">
+              <a
+                href="#"
+                class="social-link"
+                aria-label="Follow us on Instagram"
+              >
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"
+                  />
+                </svg>
+              </a>
+              <a
+                href="#"
+                class="social-link"
+                aria-label="Follow us on Facebook"
+              >
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      window.addEventListener("scroll", function () {
+        const header = document.querySelector("header");
+        const scrollTop =
+          window.pageYOffset || document.documentElement.scrollTop;
+
+        if (scrollTop > 10) {
+          header.classList.add("floating");
+        } else {
+          header.classList.remove("floating");
+        }
+      });
+
+      document.querySelectorAll(".faq-question").forEach((question) => {
+        question.addEventListener("click", () => {
+          const faqItem = question.parentElement;
+          const answer = faqItem.querySelector(".faq-answer");
+          const isActive = faqItem.classList.contains("active");
+
+          // Close all other FAQ items
+          document.querySelectorAll(".faq-item").forEach((item) => {
+            if (item !== faqItem) {
+              item.classList.remove("active");
+              item.querySelector(".faq-answer").classList.remove("active");
+            }
+          });
+
+          // Toggle current item
+          if (isActive) {
+            faqItem.classList.remove("active");
+            answer.classList.remove("active");
+          } else {
+            faqItem.classList.add("active");
+            answer.classList.add("active");
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
